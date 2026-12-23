@@ -1192,3 +1192,40 @@ footer span {
   margin-bottom: 0.5rem;
   font-size: 1.5rem;
 }
+
+/* EXPERTISE SECTION */
+#expertise {
+  padding-bottom: 5rem;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.expertise-card {
+  padding: 2rem;
+  border-top: 0.3rem solid rgba(24, 185, 207, 0.9);
+  border-radius: 1.2rem;
+  background: rgb(38, 50, 67);
+}
+
+.expertise-card h3 {
+  font-size: 1.8rem;
+  text-transform: none;
+}
+
+.expertise-card p {
+  margin: 0.8rem 0 0;
+}
+
+.expertise-contact {
+  margin: 2.5rem 0 0;
+}
+
+.expertise-contact a {
+  font-weight: 700;
+  color: rgb(29, 228, 255);
+}
