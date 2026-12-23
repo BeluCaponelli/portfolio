@@ -1192,3 +1192,127 @@ footer span {
   margin-bottom: 0.5rem;
   font-size: 1.5rem;
 }
+
+/* EXPERTISE SECTION */
+#expertise {
+  padding-bottom: 5rem;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.expertise-card {
+  padding: 2rem;
+  border-top: 0.3rem solid rgba(24, 185, 207, 0.9);
+  border-radius: 1.2rem;
+  background: rgb(38, 50, 67);
+}
+
+.expertise-card h3 {
+  font-size: 1.8rem;
+  text-transform: none;
+}
+
+.expertise-card p {
+  margin: 0.8rem 0 0;
+}
+
+.expertise-contact {
+  margin: 2.5rem 0 0;
+}
+
+.expertise-contact a {
+  font-weight: 700;
+  color: rgb(29, 228, 255);
+}
+
+/* AI QA HARNESS */
+.harness {
+  padding-bottom: 5rem;
+}
+
+.harness-card {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  border: 1px solid rgba(24, 185, 207, 0.5);
+  border-radius: 1.2rem;
+  background: rgb(38, 50, 67);
+}
+
+.harness-status {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.3rem 1.2rem;
+  border-radius: 2rem;
+  background: rgba(24, 185, 207, 0.18);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: rgb(29, 228, 255);
+}
+
+.harness-card h3 {
+  font-size: 2.4rem;
+  text-transform: none;
+}
+
+.harness-flow {
+  display: grid;
+  gap: 3rem;
+  margin: 2.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.harness-flow li {
+  position: relative;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: rgb(34, 40, 49);
+  text-align: center;
+}
+
+.harness-flow .harness-agents {
+  background: linear-gradient(99.41deg, #002cc7 -39.51%, #14748f 116.85%);
+}
+
+.harness-flow strong,
+.harness-flow span {
+  display: block;
+}
+
+.harness-flow strong {
+  font-weight: 700;
+}
+
+.harness-flow li:not(:last-child)::after {
+  content: "↓";
+  position: absolute;
+  bottom: -2.8rem;
+  left: 0;
+  width: 100%;
+  font-size: 1.8rem;
+  color: rgb(29, 228, 255);
+}
+
+.harness-extra {
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 1024px) {
+  .harness-flow {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .harness-flow li:not(:last-child)::after {
+    content: "→";
+    top: 50%;
+    bottom: auto;
+    left: 100%;
+    width: 3rem;
+    transform: translateY(-50%);
+  }
+}
