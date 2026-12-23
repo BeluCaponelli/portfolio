@@ -64,7 +64,7 @@ const spanish = {
   "social.4": "Trabajé con profesionales legales y contables para cumplir con las regulaciones.",
   "certifications.title": "Certificaciones",
   "certifications.view": "Ver credencial",
-  "certifications.more": "Cursos y otras certificaciones (19)",
+  "certifications.more": "Cursos y otras certificaciones (20)",
   "certifications.other": "Otras certificaciones",
   "contact.question": "¿Te interesa que trabajemos en equipo?",
   "contact.title": "¡Hablemos!",
