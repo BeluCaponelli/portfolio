@@ -34,6 +34,7 @@
 
     <style type="text/css" id="operaUserStyle"></style>
     <script defer="" type="text/javascript" src="js/main.js"></script>
+    <script defer="" type="text/javascript" src="js/i18n.js"></script>
   <style type="text/css"></style></head>
 
   <body>
@@ -45,19 +46,19 @@
 
         <ul class="nav-menu">
           <li class="nav-link">
-            <a href="#about">About me</a>
+            <a href="#about" data-i18n="nav.about">About me</a>
           </li>
           <li class="nav-link">
-            <a href="#projects">Projects</a>
+            <a href="#projects" data-i18n="nav.projects">Projects</a>
           </li>
            <li class="nav-link">
-            <a href="#certifications">Certifications</a>
+            <a href="#certifications" data-i18n="nav.certifications">Certifications</a>
           </li>
           <li class="nav-link">
-            <a href="#contact">Contact</a>
+            <a href="#contact" data-i18n="nav.contact">Contact</a>
           </li>
           <li class="nav-link">
-            <a href="CV_2026_BC.pdf" target="_blank">CV</a>
+            <a href="CV_2026_BC.pdf" download data-cv>CV</a>
           </li>
 
           <li class="nav-social-links social-links">
@@ -71,6 +72,11 @@
           </li>
         </ul>
 
+        <div class="lang-switch" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+        </div>
+
         <button class="hamburger" type="button" name="menu button" aria-label="Menu" aria-expanded="false">
           <div class="menu-bar"></div>
         </button>
@@ -79,21 +85,21 @@
 
     <main>
       <section>
-        <span class="salutation">Hi there!</span>
-        <h1>I'm <span class="name-highlight">Belen Caponelli</span>.</h1>
+        <span class="salutation" data-i18n="hero.hi">Hi there!</span>
+        <h1 data-i18n="hero.name">I'm <span class="name-highlight">Belen Caponelli</span>.</h1>
 
-        <p class="declaration">
+        <p class="declaration" data-i18n="hero.headline">
            Manager – AI &amp; Technology, passionate about building high-quality products through collaboration, strategy, and innovation.
         </p>
 
-        <p>
+        <p data-i18n="hero.intro">
           I’m a Manager in AI &amp; Technology at Allata, leading a team of developers and QA engineers. I help teams deliver high-quality software by combining manual testing, automation, and a strong focus on collaboration.
           With experience across finance, healthcare, logistics, and telecom projects, I’ve defined testing strategies, coached QA teams, and led continuous improvement efforts that enhanced product reliability and team efficiency.
         </p>
 
         <div class="cta-box">
-          <a href="#contact" class="cta cta1">Contact</a>
-          <a href="CV_2026_BC.pdf" target="_blank" class="cta cta2">CV</a>
+          <a href="#contact" class="cta cta1" data-i18n="nav.contact">Contact</a>
+          <a href="CV_2026_BC.pdf" download data-cv class="cta cta2">CV</a>
         </div>
       </section>
 
@@ -110,38 +116,38 @@
 
     <section id="expertise">
       <div class="separator">
-        <h2>What I Do</h2>
+        <h2 data-i18n="expertise.title">What I Do</h2>
       </div>
 
       <div class="expertise-grid">
         <div class="expertise-card">
-          <h3>QA strategy</h3>
-          <p>Test plans, processes and quality practices shaped around the team and the product.</p>
+          <h3 data-i18n="expertise.strategy">QA strategy</h3>
+          <p data-i18n="expertise.strategy.text">Test plans, processes and quality practices shaped around the team and the product.</p>
         </div>
         <div class="expertise-card">
-          <h3>Test automation</h3>
-          <p>Automated web, API and mobile tests with Selenium, Appium, Python and Java.</p>
+          <h3 data-i18n="expertise.automation">Test automation</h3>
+          <p data-i18n="expertise.automation.text">Automated web, API and mobile tests with Selenium, Appium, Python and Java.</p>
         </div>
         <div class="expertise-card">
-          <h3>AI in testing</h3>
-          <p>AI-assisted test creation and reporting, with people reviewing the results.</p>
+          <h3 data-i18n="expertise.ai">AI in testing</h3>
+          <p data-i18n="expertise.ai.text">AI-assisted test creation and reporting, with people reviewing the results.</p>
         </div>
         <div class="expertise-card">
-          <h3>Team leadership</h3>
-          <p>Leading and mentoring developers and QA engineers, from sprint planning to technical interviews.</p>
+          <h3 data-i18n="expertise.leadership">Team leadership</h3>
+          <p data-i18n="expertise.leadership.text">Leading and mentoring developers and QA engineers, from sprint planning to technical interviews.</p>
         </div>
       </div>
 
-      <p class="expertise-contact">Have a question about any of these? <a href="#contact">Get in touch</a></p>
+      <p class="expertise-contact" data-i18n="expertise.contact">Have a question about any of these? <a href="#contact">Get in touch</a></p>
     </section>
 
     <section id="about">
     <div class="separator">
-        <h2>About Me</h2>
+        <h2 data-i18n="about.title">About Me</h2>
     </div>
 
     <div>
-        <p class="about-text">
+        <p class="about-text" data-i18n="about.text">
          I'm a Manager in AI &amp; Technology who built her career in QA through hands-on experience in real-world projects. Over the years, I discovered a strong passion for software quality, collaboration, and continuous improvement. I've worked in industries like finance, healthcare, logistics, and telecommunications, leading QA efforts and driving product excellence.
 
         <br><br>
@@ -185,44 +191,44 @@
     <section id="projects">
       <div class="harness">
         <div class="separator">
-          <h2>Currently Building</h2>
+          <h2 data-i18n="harness.section">Currently Building</h2>
         </div>
 
         <div class="harness-card">
-          <span class="harness-status">In development at Allata</span>
-          <h3>AI-assisted QA harness</h3>
-          <p>
+          <span class="harness-status" data-i18n="harness.status">In development at Allata</span>
+          <h3 data-i18n="harness.title">AI-assisted QA harness</h3>
+          <p data-i18n="harness.text">
             A QA tool that turns manual tests into automated ones and helps maintain them when the application changes.
             A team of AI agents specialized in QA does the work, and an orchestrator coordinates them. People stay in control: a QA engineer reviews and approves every change before it is added.
           </p>
 
           <ol class="harness-flow">
-            <li><strong>Manual tests</strong><span>The starting point</span></li>
-            <li class="harness-agents"><strong>AI agents</strong><span>Analyze, generate and verify</span></li>
-            <li><strong>QA review</strong><span>A person approves the changes</span></li>
-            <li><strong>Automated tests</strong><span>Kept up to date as the app changes</span></li>
+            <li><strong data-i18n="harness.manual">Manual tests</strong><span data-i18n="harness.manual.text">The starting point</span></li>
+            <li class="harness-agents"><strong data-i18n="harness.agents">AI agents</strong><span data-i18n="harness.agents.text">Analyze, generate and verify</span></li>
+            <li><strong data-i18n="harness.review">QA review</strong><span data-i18n="harness.review.text">A person approves the changes</span></li>
+            <li><strong data-i18n="harness.automated">Automated tests</strong><span data-i18n="harness.automated.text">Kept up to date as the app changes</span></li>
           </ol>
 
-          <p class="harness-extra">It also helps migrate test frameworks and analyze coverage.</p>
+          <p class="harness-extra" data-i18n="harness.extra">It also helps migrate test frameworks and analyze coverage.</p>
         </div>
       </div>
 
     <div class="featured-projects-box">
         <div class="separator">
-        <h2>Projects</h2>
+        <h2 data-i18n="projects.title">Projects</h2>
         </div>
 
         <div class="project">
         <div class="project-details-box">
             <div class="project-main-info">
-            <span>Healthcare</span>
+            <span data-i18n="healthcare.name">Healthcare</span>
             <h3>QA Engineer &amp; Team Lead</h3>
-            <p>Led a cross-functional team on the client side and was the main point of contact between the business and the delivery team.</p>
+            <p data-i18n="healthcare.text">Led a cross-functional team on the client side and was the main point of contact between the business and the delivery team.</p>
             <ul>
-                <li>Built end-to-end and API test automation with Selenium, Python and Behave.</li>
-                <li>Integrated OpenAI-based tools to generate test reports and help create new automated tests.</li>
-                <li>Tested databases, APIs and web UI manually.</li>
-                <li>Ran sprint planning and Agile ceremonies, and tracked progress in Azure DevOps.</li>
+                <li data-i18n="healthcare.1">Built end-to-end and API test automation with Selenium, Python and Behave.</li>
+                <li data-i18n="healthcare.2">Integrated OpenAI-based tools to generate test reports and help create new automated tests.</li>
+                <li data-i18n="healthcare.3">Tested databases, APIs and web UI manually.</li>
+                <li data-i18n="healthcare.4">Ran sprint planning and Agile ceremonies, and tracked progress in Azure DevOps.</li>
             </ul>
             </div>
             <div class="project-tools">
@@ -239,14 +245,14 @@
         <div class="project">
         <div class="project-details-box">
             <div class="project-main-info">
-            <span>Finance Platform</span>
+            <span data-i18n="finance.name">Finance Platform</span>
             <h3>QA Lead</h3>
-            <p>Led the QA strategy for a financial services platform and set up QA processes and practices across the team.</p>
+            <p data-i18n="finance.text">Led the QA strategy for a financial services platform and set up QA processes and practices across the team.</p>
             <ul>
-                <li>Analyzed user stories and requirements with PMs and BAs in pre-planning sessions.</li>
-                <li>Led test automation with Selenium, Java and Cucumber.</li>
-                <li>Tested SQL data, APIs and cross-browser behavior.</li>
-                <li>Built Azure DevOps dashboards and took part in code reviews with the QA team.</li>
+                <li data-i18n="finance.1">Analyzed user stories and requirements with PMs and BAs in pre-planning sessions.</li>
+                <li data-i18n="finance.2">Led test automation with Selenium, Java and Cucumber.</li>
+                <li data-i18n="finance.3">Tested SQL data, APIs and cross-browser behavior.</li>
+                <li data-i18n="finance.4">Built Azure DevOps dashboards and took part in code reviews with the QA team.</li>
             </ul>
             </div>
             <div class="project-tools">
@@ -263,13 +269,13 @@
         <div class="project">
         <div class="project-details-box">
             <div class="project-main-info">
-            <span>Logistics Software</span>
+            <span data-i18n="logistics.name">Logistics Software</span>
             <h3>Manual QA</h3>
-            <p>Tested logistics software from the interface to the data, working closely with the client.</p>
+            <p data-i18n="logistics.text">Tested logistics software from the interface to the data, working closely with the client.</p>
             <ul>
-                <li>Checked the UI across browsers and validated data in SQL Server.</li>
-                <li>Ran performance tests with JMeter and validated APIs with SoapUI.</li>
-                <li>Defined and reviewed user stories with the client.</li>
+                <li data-i18n="logistics.1">Checked the UI across browsers and validated data in SQL Server.</li>
+                <li data-i18n="logistics.2">Ran performance tests with JMeter and validated APIs with SoapUI.</li>
+                <li data-i18n="logistics.3">Defined and reviewed user stories with the client.</li>
             </ul>
             </div>
             <div class="project-tools">
@@ -286,13 +292,13 @@
         <div class="project">
         <div class="project-details-box">
             <div class="project-main-info">
-            <span>Telecommunications</span>
+            <span data-i18n="telecom.name">Telecommunications</span>
             <h3>QA Analyst</h3>
-            <p>Tested telecom systems alongside end users and business stakeholders.</p>
+            <p data-i18n="telecom.text">Tested telecom systems alongside end users and business stakeholders.</p>
             <ul>
-                <li>Covered regression, exploratory and UAT scenarios.</li>
-                <li>Analyzed big data outputs and validated API integrations.</li>
-                <li>Helped resolve issues and improve the QA process.</li>
+                <li data-i18n="telecom.1">Covered regression, exploratory and UAT scenarios.</li>
+                <li data-i18n="telecom.2">Analyzed big data outputs and validated API integrations.</li>
+                <li data-i18n="telecom.3">Helped resolve issues and improve the QA process.</li>
             </ul>
             </div>
             <div class="project-tools">
@@ -309,14 +315,14 @@
         <div class="project">
         <div class="project-details-box">
             <div class="project-main-info">
-            <span>Social Mobile App</span>
+            <span data-i18n="social.name">Social Mobile App</span>
             <h3>QA Engineer &amp; Co-Founder</h3>
-            <p>Co-created two mobile apps built with Flutter, from the idea to delivery.</p>
+            <p data-i18n="social.text">Co-created two mobile apps built with Flutter, from the idea to delivery.</p>
             <ul>
-                <li>Defined the concept, requirements and user stories.</li>
-                <li>Led sprint planning and effort estimates.</li>
-                <li>Tested manually, automated tests with Appium and Java, and ran performance and stress tests with Postman.</li>
-                <li>Worked with legal and accounting professionals on compliance.</li>
+                <li data-i18n="social.1">Defined the concept, requirements and user stories.</li>
+                <li data-i18n="social.2">Led sprint planning and effort estimates.</li>
+                <li data-i18n="social.3">Tested manually, automated tests with Appium and Java, and ran performance and stress tests with Postman.</li>
+                <li data-i18n="social.4">Worked with legal and accounting professionals on compliance.</li>
             </ul>
             </div>
             <div class="project-tools">
@@ -337,7 +343,7 @@
     
     <section id="certifications">
       <div class="separator">
-        <h2>Certifications</h2>
+        <h2 data-i18n="certifications.title">Certifications</h2>
       </div>
 
       <div class="featured-certifications">
@@ -346,7 +352,7 @@
           <div>
             <h3>AWS Certified AI Practitioner</h3>
             <p>Amazon Web Services</p>
-            <a href="https://www.credly.com/badges/ef79ef4d-6ab9-473c-9b23-77a5ace78f9a" target="_blank" rel="noopener">View credential</a>
+            <a href="https://www.credly.com/badges/ef79ef4d-6ab9-473c-9b23-77a5ace78f9a" target="_blank" rel="noopener" data-i18n="certifications.view">View credential</a>
           </div>
         </div>
         <div class="featured-certification">
@@ -366,7 +372,7 @@
       </div>
 
       <details class="more-certifications">
-        <summary>Courses and other certifications (19)</summary>
+        <summary data-i18n="certifications.more">Courses and other certifications (19)</summary>
 
       <div class="certification-category">
         <div class="certification-header">
@@ -404,7 +410,7 @@
       <div class="certification-category">
         <div class="certification-header">
           
-          <h3>Other Certifications</h3>
+          <h3 data-i18n="certifications.other">Other Certifications</h3>
         </div>
         <ul>
           <li><strong>Introduction to Artificial Intelligence</strong> - LinkedIn</li>
@@ -418,15 +424,15 @@
 
     <section id="contact">
       <div>
-        <span>Interested in working together?</span>
+        <span data-i18n="contact.question">Interested in working together?</span>
 
-        <h4>Feel free to reach out!</h4>
+        <h4 data-i18n="contact.title">Feel free to reach out!</h4>
 
-        <p>
+        <p data-i18n="contact.text">
             Send me an email and I'll be happy to answer your questions or explore collaboration opportunities.
         </p>
 
-        <a href="mailto:belencaponelli@gmail.com" class="cta cta2">Get in touch</a>
+        <a href="mailto:belencaponelli@gmail.com" class="cta cta2" data-i18n="contact.button">Get in touch</a>
       </div>
 
       <aside class="contact-social-links social-links">
@@ -442,7 +448,7 @@
     </section>
 
     <footer>
-      <p>designed and developed by <span>Belen Caponelli</span></p>
+      <p data-i18n="footer.credit">designed and developed by <span>Belen Caponelli</span></p>
       <p> V3.1</p>
     </footer>
   
