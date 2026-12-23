@@ -492,12 +492,6 @@ h3 {
   text-transform: uppercase;
 }
 
-.project-main-info .project-dates {
-  margin: 0.4rem 0 0;
-  font-weight: 600;
-  color: rgb(178, 185, 207);
-}
-
 .project-main-info p > a {
   font-family: 'Nunito Sans', sans-serif;
   font-weight: 700;
