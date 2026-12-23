@@ -28,6 +28,7 @@
 /*******************************************/
 html {
   font-size: 62.5%;
+  scroll-padding-top: 9rem;
 }
 
 html,
@@ -121,8 +122,12 @@ font-family: 'Fira Sans', sans-serif;
 /*******************************************/
 /* HEADER AND NAV STYLING */
 header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   padding: 1rem 2rem;
   border-bottom: 1px solid rgb(38, 50, 67);
+  background: rgb(34, 40, 49);
 }
 
 nav {
@@ -383,7 +388,7 @@ main {
   justify-content: center;
   align-items: center;
 
-  padding-bottom: 10rem;
+  padding-bottom: 5rem;
 }
 
 .separator {
@@ -465,7 +470,7 @@ main {
   justify-content: center;
   align-items: center;
   gap: 3.5rem;
-  padding-bottom: 10rem;
+  padding-bottom: 5rem;
 }
 
 .project {
@@ -594,7 +599,7 @@ h3 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding-bottom: 10rem;
+  padding-bottom: 5rem;
 
   text-align: center;
 }
@@ -816,11 +821,11 @@ footer span {
 
   header {
     width: 100%;
-    padding: 2rem 3.5rem;
+    padding: 1rem 3.5rem;
   }
 
   .logo {
-    width: 7.5rem;
+    width: 5.5rem;
   }
 
   main section {
@@ -847,7 +852,7 @@ footer span {
     position: relative;
     min-width: 100%;
     gap: 2.5rem;
-    margin-top:15rem;
+    margin-top: 4rem;
     background: none;
   }
 
@@ -992,7 +997,7 @@ footer span {
 
   header {
     width: 100%;
-    padding: 2rem 5.5rem;
+    padding: 1rem 5.5rem;
   }
 
   nav {
@@ -1104,7 +1109,7 @@ footer span {
 
 /* CERTIFICATIONS SECTION */
 #certifications {
-  padding-bottom: 10rem;
+  padding-bottom: 5rem;
 }
 
 .certification-category {
@@ -1118,9 +1123,58 @@ footer span {
   margin-bottom: 1rem;
 }
 
-.certification-header img {
-  width: 4rem;
-  height: auto;
+.certification-header img,
+.featured-certification img {
+  box-sizing: border-box;
+  width: 6.4rem;
+  height: 4rem;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  background: #fff;
+}
+
+.featured-certifications {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.featured-certification {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  border: 1px solid rgba(24, 185, 207, 0.5);
+  border-radius: 1.2rem;
+  background: rgb(38, 50, 67);
+}
+
+.featured-certification img {
+  flex: none;
+  width: 8rem;
+  height: 6rem;
+}
+
+.featured-certification h3 {
+  font-size: 1.8rem;
+  text-transform: none;
+}
+
+.featured-certification p {
+  margin: 0.4rem 0 0;
+}
+
+.more-certifications summary {
+  padding: 1rem 0;
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #7e92d9;
+  cursor: pointer;
+}
+
+.more-certifications .certification-category {
+  margin: 2rem 0 3rem;
 }
 
 .certification-category h3 {
