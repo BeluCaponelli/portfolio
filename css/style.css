@@ -1005,7 +1005,7 @@ footer span {
 
   .nav-menu {
     position: static;
-    width: 30%;
+    width: auto;
     height: auto;
     justify-self: flex-end;
     flex-direction: row;
@@ -1063,7 +1063,7 @@ footer span {
   }
 
   .project {
-    height: 35rem;
+    min-height: 35rem;
   }
 
   .project-image-box {
