@@ -1176,6 +1176,15 @@ footer span {
   margin: 0.4rem 0 0;
 }
 
+.featured-certification a {
+  font-weight: 700;
+  color: rgb(29, 228, 255);
+}
+
+.featured-certification a:hover {
+  text-decoration: underline;
+}
+
 .more-certifications summary {
   padding: 1rem 0;
   font-size: 1.7rem;
