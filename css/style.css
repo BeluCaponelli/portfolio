@@ -497,6 +497,15 @@ h3 {
   text-transform: uppercase;
 }
 
+.project-main-info ul {
+  margin: 0;
+  padding-left: 1.8rem;
+}
+
+.project-main-info li {
+  margin-bottom: 0.6rem;
+}
+
 .project-main-info p > a {
   font-family: 'Nunito Sans', sans-serif;
   font-weight: 700;
@@ -511,6 +520,10 @@ h3 {
   display: flex;
   align-items: center;
   gap: 2rem;
+}
+
+.project-tools {
+  padding: 1.2rem 0 2rem;
 }
 
 .project-tools p {
@@ -862,8 +875,6 @@ footer span {
 
   .separator ~ .project:nth-child(odd) {
     flex-direction: row-reverse;
-
-    text-align: right;
   }
 
   .project {
@@ -944,8 +955,8 @@ footer span {
   width: 60%; /* o el ancho que desees */
 }
 
-  .separator ~ .project.project3 .project-main-info::before {
-    left: 3.7rem;
+  .project-tools {
+    padding: 0;
   }
 
   .project-tools p {
