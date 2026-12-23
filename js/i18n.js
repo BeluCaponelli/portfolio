@@ -7,7 +7,7 @@ const spanish = {
   "hero.hi": "¡Hola!",
   "hero.name": "Soy <span class=\"name-highlight\">Belen Caponelli</span>.",
   "hero.headline": "Manager – AI &amp; Technology, con pasión por crear productos de alta calidad a través de la colaboración, la estrategia y la innovación.",
-  "hero.intro": "En Allata lidero un equipo de developers y QA engineers. Ayudo a los equipos a entregar software de alta calidad combinando testing manual y automatización, con experiencia en proyectos de finanzas, salud, logística y telecomunicaciones.",
+  "hero.intro": "En Allata lidero un equipo de developers y QA engineers, y trabajo para sumar IA al testing. Ayudo a los equipos a entregar software confiable con estrategia de QA, automatización e IA, y tengo experiencia en finanzas, salud, logística y telecomunicaciones.",
   "expertise.title": "Qué hago",
   "expertise.strategy": "Estrategia de QA",
   "expertise.strategy.text": "Planes de prueba, procesos y prácticas de calidad pensados para cada equipo y cada producto.",
